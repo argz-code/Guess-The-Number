@@ -1,7 +1,7 @@
 print("❤️ WELCOME TO THE GAME ❤️")
 import random
 comp= random.randint(1,100)
-print("Hi...I am Compy....lets play a game...i bet u will enjoy it\nI have picked a number...you have 🔟 chances to guess what is it?")
+print("Hi...I am Compy....lets play a game...i bet u will enjoy it\nI have picked a number between 1 to 100...you have 🔟 chances to guess what is it?")
 user=int(input("Kindly enter the number you have guessed : "))
 i=1
 while(user != comp):
